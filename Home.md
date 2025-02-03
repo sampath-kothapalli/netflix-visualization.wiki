@@ -76,3 +76,10 @@ Define the target variable for the project.
 
 🔗 For more details, [check the project repository](https://github.com/sampath-kothapalli/netflix-visualization)!* 🚀
 
+<div align="center">
+  <a href="URL_OF_PAGE_1">  <img src="/images/your-nav-bar.png" usemap="#navigation" alt="Navigation" width="600">
+  </a>
+</div>
+
+<map name="navigation">
+  <area shape="rect" coords="0, 0, 150, 80" href="URL_OF_PAGE_1" alt="Python">  <area shape="rect" coords="150, 0, 300, 80" href="URL_OF_PAGE_2" alt="Tableau">  <area shape="rect" coords="300, 0, 450, 80" href="URL_OF_PAGE_3" alt="SQL">  <area shape="rect" coords="450, 0, 600, 80" href="URL_OF_PAGE_4" alt="Machine Learning">  </map>
