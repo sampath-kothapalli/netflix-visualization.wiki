@@ -74,6 +74,5 @@ Define the target variable for the project.
 
 ---
 
-💡 *For more details, check the project repository!* 🚀
+🔗 For more details, [check the project repository](https://github.com/sampath-kothapalli/netflix-visualization)!* 🚀
 
-🔗 [[Check the Project Repository](https://github.com/sampath-kothapalli/netflix-visualization)](https://github.com/sampath-kothapalli/netflix-visualization)
