@@ -76,12 +76,3 @@ Define the target variable for the project.
 
 🔗 For more details, [check the project repository](https://github.com/sampath-kothapalli/netflix-visualization)!* 🚀
 
-<div align="center">
-
-### 🔹 [🏠 Home](https://github.com/sampath-kothapalli/wiki) 🔹 |  
-### 🔸 [📂 Projects](https://github.com/sampath-kothapalli/wiki/Projects) 🔸 |  
-### 🟢 [🐍 Python](https://github.com/sampath-kothapalli/wiki/Python-Projects) 🟢 |  
-### 🔵 [🗄 SQL](https://github.com/sampath-kothapalli/wiki/SQL-Projects) 🔵 |  
-### 🟣 [🤖 Machine Learning](https://github.com/sampath-kothapalli/wiki/Machine-Learning) 🟣  
-
-</div>
