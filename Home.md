@@ -50,7 +50,7 @@ Define the target variable for the project.
 ---
 
 ## 🔍 Solution Approach (Updated)
-1. **📥 Data Collection** - Obtained from [[Kaggle Netflix Dataset](https://www.kaggle.com/shivamb/netflix-shows)](https://www.kaggle.com/shivamb/netflix-shows).
+1. **📥 Data Collection** - Obtained from [Kaggle Netflix Dataset](https://www.kaggle.com/shivamb/netflix-shows).
 2. **🧹 Data Cleaning & Preprocessing**  
    - Unnesting columns with multiple comma-separated values.
    - Handling missing values:  
